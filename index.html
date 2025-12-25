@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Coder / Decoder</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+<h1>Coder / Decoder</h1>
+
+<div class="controls">
+
+  <div class="control-group">
+    <label>Choose Cipher</label>
+    <select id="cipherSelect">
+      <option value="caesar">Caesar Cipher</option>
+      <option value="morse">Morse Code</option>
+    </select>
+  </div>
+
+  <div class="control-group">
+    <label>Mode</label>
+    <select id="modeSelect">
+      <option value="encode">Encode</option>
+      <option value="decode">Decode</option>
+    </select>
+  </div>
+
+  <div class="control-group" id="caesarControls">
+    <label>Shift</label>
+    <input type="number" id="shiftInput" value="3" min="1" max="25">
+  </div>
+
+  <div class="control-group" id="morseControls" style="display:none;">
+    <label>Morse Mode</label>
+    <select id="morseType">
+      <option value="normal">Normal</option>
+      <option value="reversed">Reversed</option>
+      <option value="inverted">Inverted</option>
+    </select>
+  </div>
+
+</div>
+
+<div class="actions">
+  <button id="processBtn">Run</button>
+  <button id="loadJoke">Load Joke (Random Cipher)</button>
+</div>
+
+<div class="text-areas">
+  <div>
+    <label>Input</label>
+    <textarea id="inputText"></textarea>
+    <button id="copyInput">Copy Input</button>
+  </div>
+
+  <div>
+    <label>Output</label>
+    <textarea id="outputText" readonly></textarea>
+    <button id="copyOutput">Copy Output</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

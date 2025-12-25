@@ -1,0 +1,75 @@
+body {
+  font-family: system-ui, Arial, sans-serif;
+  background: #1f2933;
+  color: white;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+.controls {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+select, input {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+.actions {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #4a6fa5;
+  color: white;
+  cursor: pointer;
+  margin: 5px;
+}
+
+button:hover {
+  background: #3b5a85;
+}
+
+.text-areas {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.text-areas > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 420px;
+  max-width: 100%;
+}
+
+textarea {
+  height: 220px;
+  font-size: 16px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  resize: vertical;
+}
